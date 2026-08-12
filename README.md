@@ -10,7 +10,7 @@ The dashboard was designed to provide a study-level view of data quality, query 
 
 ## 📊 Dashboard Preview
 
-![Clinical Data Management Dashboard](Dashboard_Preview.png)
+![Clinical Data Management Dashboard](Dashboard_Preview.png.png)
 
 ## 🎯 Project Objectives
 
