@@ -8,6 +8,10 @@ The dashboard was designed to provide a study-level view of data quality, query 
 
 > **Note:** This project uses entirely simulated clinical trial data and contains no real patient, sponsor, study, or confidential company information.
 
+## 📊 Dashboard Preview
+
+![Clinical Data Management Dashboard](Dashboard_Preview.png)
+
 ## 🎯 Project Objectives
 
 * Monitor overall clinical data quality and completeness
